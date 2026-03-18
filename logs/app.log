@@ -1,0 +1,418 @@
+2026-03-02 15:41:46 [main] INFO  BaseClass - properties file loaded
+2026-03-02 15:41:49 [main] INFO  BaseClass - Chrome Instance is created.
+2026-03-02 15:43:05 [main] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-02 15:43:05 [main] TRACE BaseClass - This is a Trace message
+2026-03-02 15:43:05 [main] DEBUG BaseClass - This is a debug message
+2026-03-02 15:43:05 [main] WARN  BaseClass - This is a warm message
+2026-03-02 15:43:05 [main] INFO  BaseClass - ActionDriver instance is created
+2026-03-02 15:43:22 [main] INFO  ActionDriver - Unable to click the element:invalid session id
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [95e5b69a184b047006029658728b9983, findElement {value=//button[@type='submit'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63522}, goog:processID: 23160, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63522/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 95e5b69a184b047006029658728b9983
+2026-03-02 15:43:22 [main] INFO  ActionDriver - Unable to click the element:invalid session id
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [95e5b69a184b047006029658728b9983, findElement {value=oxd-userdropdown-name, using=class name}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63522}, goog:processID: 23160, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63522/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 95e5b69a184b047006029658728b9983
+2026-03-02 15:43:22 [main] INFO  ActionDriver - Unable to click the element:invalid session id
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [95e5b69a184b047006029658728b9983, findElement {value=//a[text()='Logout'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63522}, goog:processID: 23160, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63522/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 95e5b69a184b047006029658728b9983
+2026-03-02 15:43:22 [main] INFO  BaseClass - WebDriver instance is closed.
+2026-03-03 14:34:11 [main] INFO  BaseClass - properties file loaded
+2026-03-03 14:34:14 [main] INFO  BaseClass - Chrome Instance is created.
+2026-03-03 14:34:22 [main] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-03 14:34:22 [main] TRACE BaseClass - This is a Trace message
+2026-03-03 14:34:22 [main] DEBUG BaseClass - This is a debug message
+2026-03-03 14:34:22 [main] WARN  BaseClass - This is a warm message
+2026-03-03 14:34:22 [main] INFO  BaseClass - ActionDriver instance is created
+2026-03-03 14:34:22 [main] INFO  ActionDriver - Entered text on Element with name: username-->Admin
+2026-03-03 14:34:23 [main] INFO  ActionDriver - Entered text on Element with name: password-->admin123
+2026-03-03 14:34:23 [main] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-03-03 14:35:53 [main] INFO  ActionDriver - Unable to click the element:no such element: Unable to locate element: {"method":"css selector","selector":".oxd\-userdropdown\-name"}
+  (Session info: chrome=145.0.7632.117)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0eef6a1ac84af584d04115d033e758e0, findElement {using=class name, value=oxd-userdropdown-name}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61904}, goog:processID: 8792, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61904/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0eef6a1ac84af584d04115d033e758e0
+2026-03-03 14:37:23 [main] INFO  ActionDriver - Unable to click the element:no such element: Unable to locate element: {"method":"xpath","selector":"//a[text()='Logout']"}
+  (Session info: chrome=145.0.7632.117)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0eef6a1ac84af584d04115d033e758e0, findElement {using=xpath, value=//a[text()='Logout']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61904}, goog:processID: 8792, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61904/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0eef6a1ac84af584d04115d033e758e0
+2026-03-03 14:37:24 [main] INFO  BaseClass - WebDriver instance is closed.
+2026-03-03 15:10:52 [main] INFO  BaseClass - properties file loaded
+2026-03-03 15:10:55 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - Chrome Instance is created.
+2026-03-03 15:10:55 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - Chrome Instance is created.
+2026-03-03 15:10:55 [TestNG-test-OrangeHRMTest_chrome-4] INFO  BaseClass - Chrome Instance is created.
+2026-03-03 15:10:55 [TestNG-test-OrangeHRMTest_chrome-3] INFO  BaseClass - Chrome Instance is created.
+2026-03-03 15:11:04 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-03 15:11:04 [TestNG-test-OrangeHRMTest_chrome-1] TRACE BaseClass - This is a Trace message
+2026-03-03 15:11:04 [TestNG-test-OrangeHRMTest_chrome-1] DEBUG BaseClass - This is a debug message
+2026-03-03 15:11:04 [TestNG-test-OrangeHRMTest_chrome-1] WARN  BaseClass - This is a warm message
+2026-03-03 15:11:04 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - ActionDriver instance is created37
+2026-03-03 15:11:06 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-03 15:11:06 [TestNG-test-OrangeHRMTest_chrome-2] TRACE BaseClass - This is a Trace message
+2026-03-03 15:11:06 [TestNG-test-OrangeHRMTest_chrome-2] DEBUG BaseClass - This is a debug message
+2026-03-03 15:11:06 [TestNG-test-OrangeHRMTest_chrome-2] WARN  BaseClass - This is a warm message
+2026-03-03 15:11:06 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - WebDriver instance is closed.
+2026-03-03 15:11:06 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - WebDriver instance is closed.
+2026-03-03 15:11:07 [TestNG-test-OrangeHRMTest_chrome-4] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-03 15:11:07 [TestNG-test-OrangeHRMTest_chrome-4] TRACE BaseClass - This is a Trace message
+2026-03-03 15:11:07 [TestNG-test-OrangeHRMTest_chrome-4] DEBUG BaseClass - This is a debug message
+2026-03-03 15:11:07 [TestNG-test-OrangeHRMTest_chrome-4] WARN  BaseClass - This is a warm message
+2026-03-03 15:11:07 [TestNG-test-OrangeHRMTest_chrome-4] INFO  BaseClass - ActionDriver instance is created40
+2026-03-03 15:11:08 [TestNG-test-OrangeHRMTest_chrome-3] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-03 15:11:08 [TestNG-test-OrangeHRMTest_chrome-3] TRACE BaseClass - This is a Trace message
+2026-03-03 15:11:08 [TestNG-test-OrangeHRMTest_chrome-3] DEBUG BaseClass - This is a debug message
+2026-03-03 15:11:08 [TestNG-test-OrangeHRMTest_chrome-3] WARN  BaseClass - This is a warm message
+2026-03-03 15:50:53 [main] INFO  BaseClass - properties file loaded
+2026-03-03 15:50:56 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - Chrome Instance is created.
+2026-03-03 15:50:57 [TestNG-test-OrangeHRMTest_chrome-3] INFO  BaseClass - Chrome Instance is created.
+2026-03-03 15:50:57 [TestNG-test-OrangeHRMTest_chrome-4] INFO  BaseClass - Chrome Instance is created.
+2026-03-03 15:50:57 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - Chrome Instance is created.
+2026-03-03 15:51:11 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-03 15:51:11 [TestNG-test-OrangeHRMTest_chrome-1] TRACE BaseClass - This is a Trace message
+2026-03-03 15:51:11 [TestNG-test-OrangeHRMTest_chrome-1] DEBUG BaseClass - This is a debug message
+2026-03-03 15:51:11 [TestNG-test-OrangeHRMTest_chrome-1] WARN  BaseClass - This is a warm message
+2026-03-03 15:51:11 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - ActionDriver initlialized for thread: 36
+2026-03-03 15:51:12 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - WebDriver instance is closed.
+2026-03-03 15:51:49 [TestNG-test-OrangeHRMTest_chrome-3] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-03 15:51:49 [TestNG-test-OrangeHRMTest_chrome-3] TRACE BaseClass - This is a Trace message
+2026-03-03 15:51:49 [TestNG-test-OrangeHRMTest_chrome-3] DEBUG BaseClass - This is a debug message
+2026-03-03 15:51:49 [TestNG-test-OrangeHRMTest_chrome-3] WARN  BaseClass - This is a warm message
+2026-03-03 15:51:50 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-03 15:51:50 [TestNG-test-OrangeHRMTest_chrome-2] TRACE BaseClass - This is a Trace message
+2026-03-03 15:51:50 [TestNG-test-OrangeHRMTest_chrome-2] DEBUG BaseClass - This is a debug message
+2026-03-03 15:51:50 [TestNG-test-OrangeHRMTest_chrome-2] WARN  BaseClass - This is a warm message
+2026-03-03 15:51:50 [TestNG-test-OrangeHRMTest_chrome-4] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-03 15:51:50 [TestNG-test-OrangeHRMTest_chrome-4] TRACE BaseClass - This is a Trace message
+2026-03-03 15:51:50 [TestNG-test-OrangeHRMTest_chrome-4] DEBUG BaseClass - This is a debug message
+2026-03-03 15:51:50 [TestNG-test-OrangeHRMTest_chrome-4] WARN  BaseClass - This is a warm message
+2026-03-03 15:53:58 [main] INFO  BaseClass - properties file loaded
+2026-03-03 15:53:59 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - Chrome Instance is created.
+2026-03-03 15:53:59 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - Chrome Instance is created.
+2026-03-03 15:54:14 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-03 15:54:14 [TestNG-test-OrangeHRMTest_chrome-1] TRACE BaseClass - This is a Trace message
+2026-03-03 15:54:14 [TestNG-test-OrangeHRMTest_chrome-1] DEBUG BaseClass - This is a debug message
+2026-03-03 15:54:14 [TestNG-test-OrangeHRMTest_chrome-1] WARN  BaseClass - This is a warm message
+2026-03-03 15:54:14 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - ActionDriver initlialized for thread: 34
+2026-03-03 15:54:14 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-03 15:54:14 [TestNG-test-OrangeHRMTest_chrome-2] TRACE BaseClass - This is a Trace message
+2026-03-03 15:54:14 [TestNG-test-OrangeHRMTest_chrome-2] DEBUG BaseClass - This is a debug message
+2026-03-03 15:54:14 [TestNG-test-OrangeHRMTest_chrome-2] WARN  BaseClass - This is a warm message
+2026-03-03 15:54:14 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - ActionDriver initlialized for thread: 35
+2026-03-03 15:54:14 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - WebDriver instance is closed.
+2026-03-03 15:54:16 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - WebDriver instance is closed.
+2026-03-04 14:27:57 [main] INFO  BaseClass - properties file loaded
+2026-03-04 14:28:00 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - Chrome Instance is created.
+2026-03-04 14:28:00 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - Chrome Instance is created.
+2026-03-04 14:28:07 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-04 14:28:07 [TestNG-test-OrangeHRMTest_chrome-1] TRACE BaseClass - This is a Trace message
+2026-03-04 14:28:07 [TestNG-test-OrangeHRMTest_chrome-1] DEBUG BaseClass - This is a debug message
+2026-03-04 14:28:07 [TestNG-test-OrangeHRMTest_chrome-1] WARN  BaseClass - This is a warm message
+2026-03-04 14:28:07 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - ActionDriver initlialized for thread: 34
+2026-03-04 14:28:08 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-04 14:28:08 [TestNG-test-OrangeHRMTest_chrome-2] TRACE BaseClass - This is a Trace message
+2026-03-04 14:28:08 [TestNG-test-OrangeHRMTest_chrome-2] DEBUG BaseClass - This is a debug message
+2026-03-04 14:28:08 [TestNG-test-OrangeHRMTest_chrome-2] WARN  BaseClass - This is a warm message
+2026-03-04 14:28:08 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - ActionDriver initlialized for thread: 35
+2026-03-04 14:28:08 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - WebDriver instance is closed.
+2026-03-04 14:28:08 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - WebDriver instance is closed.
+2026-03-04 14:29:03 [main] INFO  BaseClass - properties file loaded
+2026-03-04 14:29:05 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - Chrome Instance is created.
+2026-03-04 14:29:05 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - Chrome Instance is created.
+2026-03-04 14:29:13 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-04 14:29:13 [TestNG-test-OrangeHRMTest_chrome-2] TRACE BaseClass - This is a Trace message
+2026-03-04 14:29:13 [TestNG-test-OrangeHRMTest_chrome-2] DEBUG BaseClass - This is a debug message
+2026-03-04 14:29:13 [TestNG-test-OrangeHRMTest_chrome-2] WARN  BaseClass - This is a warm message
+2026-03-04 14:29:13 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - ActionDriver initlialized for thread: 35
+2026-03-04 14:29:13 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-04 14:29:13 [TestNG-test-OrangeHRMTest_chrome-1] TRACE BaseClass - This is a Trace message
+2026-03-04 14:29:13 [TestNG-test-OrangeHRMTest_chrome-1] DEBUG BaseClass - This is a debug message
+2026-03-04 14:29:13 [TestNG-test-OrangeHRMTest_chrome-1] WARN  BaseClass - This is a warm message
+2026-03-04 14:29:13 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - ActionDriver initlialized for thread: 34
+2026-03-04 14:29:13 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - WebDriver instance is closed.
+2026-03-04 14:29:13 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - WebDriver instance is closed.
+2026-03-04 14:35:09 [main] INFO  BaseClass - properties file loaded
+2026-03-04 14:35:10 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - Chrome Instance is created.
+2026-03-04 14:35:10 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - Chrome Instance is created.
+2026-03-04 14:35:51 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-04 14:35:51 [TestNG-test-OrangeHRMTest_chrome-2] TRACE BaseClass - This is a Trace message
+2026-03-04 14:35:51 [TestNG-test-OrangeHRMTest_chrome-2] DEBUG BaseClass - This is a debug message
+2026-03-04 14:35:51 [TestNG-test-OrangeHRMTest_chrome-2] WARN  BaseClass - This is a warm message
+2026-03-04 14:35:51 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - ActionDriver initlialized for thread: 35
+2026-03-04 14:35:51 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - WebDriver instance is closed.
+2026-03-04 14:36:12 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-04 14:36:12 [TestNG-test-OrangeHRMTest_chrome-1] TRACE BaseClass - This is a Trace message
+2026-03-04 14:36:12 [TestNG-test-OrangeHRMTest_chrome-1] DEBUG BaseClass - This is a debug message
+2026-03-04 14:36:12 [TestNG-test-OrangeHRMTest_chrome-1] WARN  BaseClass - This is a warm message
+2026-03-04 14:36:29 [main] INFO  BaseClass - properties file loaded
+2026-03-04 14:36:30 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - Chrome Instance is created.
+2026-03-04 14:36:30 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - Chrome Instance is created.
+2026-03-04 14:36:51 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-04 14:36:51 [TestNG-test-OrangeHRMTest_chrome-1] TRACE BaseClass - This is a Trace message
+2026-03-04 14:36:51 [TestNG-test-OrangeHRMTest_chrome-1] DEBUG BaseClass - This is a debug message
+2026-03-04 14:36:51 [TestNG-test-OrangeHRMTest_chrome-1] WARN  BaseClass - This is a warm message
+2026-03-04 14:36:51 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - ActionDriver initlialized for thread: 34
+2026-03-04 14:36:51 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - WebDriver instance is closed.
+2026-03-04 14:37:12 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-04 14:37:12 [TestNG-test-OrangeHRMTest_chrome-2] TRACE BaseClass - This is a Trace message
+2026-03-04 14:37:12 [TestNG-test-OrangeHRMTest_chrome-2] DEBUG BaseClass - This is a debug message
+2026-03-04 14:37:12 [TestNG-test-OrangeHRMTest_chrome-2] WARN  BaseClass - This is a warm message
+2026-03-04 14:37:42 [main] INFO  BaseClass - properties file loaded
+2026-03-04 14:37:43 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - Chrome Instance is created.
+2026-03-04 14:37:43 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - Chrome Instance is created.
+2026-03-04 14:38:20 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-04 14:38:20 [TestNG-test-OrangeHRMTest_chrome-2] TRACE BaseClass - This is a Trace message
+2026-03-04 14:38:20 [TestNG-test-OrangeHRMTest_chrome-2] DEBUG BaseClass - This is a debug message
+2026-03-04 14:38:20 [TestNG-test-OrangeHRMTest_chrome-2] WARN  BaseClass - This is a warm message
+2026-03-04 14:38:20 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - ActionDriver initlialized for thread: 35
+2026-03-04 14:38:20 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - WebDriver instance is closed.
+2026-03-04 14:38:23 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-04 14:38:23 [TestNG-test-OrangeHRMTest_chrome-1] TRACE BaseClass - This is a Trace message
+2026-03-04 14:38:23 [TestNG-test-OrangeHRMTest_chrome-1] DEBUG BaseClass - This is a debug message
+2026-03-04 14:38:23 [TestNG-test-OrangeHRMTest_chrome-1] WARN  BaseClass - This is a warm message
+2026-03-04 14:38:49 [main] INFO  BaseClass - properties file loaded
+2026-03-04 14:38:50 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - Chrome Instance is created.
+2026-03-04 14:38:50 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - Chrome Instance is created.
+2026-03-04 14:39:10 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-04 14:39:10 [TestNG-test-OrangeHRMTest_chrome-2] TRACE BaseClass - This is a Trace message
+2026-03-04 14:39:10 [TestNG-test-OrangeHRMTest_chrome-2] DEBUG BaseClass - This is a debug message
+2026-03-04 14:39:10 [TestNG-test-OrangeHRMTest_chrome-2] WARN  BaseClass - This is a warm message
+2026-03-04 14:39:10 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - ActionDriver initlialized for thread: 35
+2026-03-04 14:39:10 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - WebDriver instance is closed.
+2026-03-04 14:39:19 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-04 14:39:19 [TestNG-test-OrangeHRMTest_chrome-1] TRACE BaseClass - This is a Trace message
+2026-03-04 14:39:19 [TestNG-test-OrangeHRMTest_chrome-1] DEBUG BaseClass - This is a debug message
+2026-03-04 14:39:19 [TestNG-test-OrangeHRMTest_chrome-1] WARN  BaseClass - This is a warm message
+2026-03-04 14:51:09 [main] INFO  BaseClass - properties file loaded
+2026-03-04 14:51:13 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - Firefox Instance is created.
+2026-03-04 14:51:14 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - Firefox Instance is created.
+2026-03-04 14:51:20 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-04 14:51:20 [TestNG-test-OrangeHRMTest_chrome-1] TRACE BaseClass - This is a Trace message
+2026-03-04 14:51:20 [TestNG-test-OrangeHRMTest_chrome-1] DEBUG BaseClass - This is a debug message
+2026-03-04 14:51:20 [TestNG-test-OrangeHRMTest_chrome-1] WARN  BaseClass - This is a warm message
+2026-03-04 14:51:20 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - ActionDriver initlialized for thread: 34
+2026-03-04 14:51:21 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - WebDriver instance is closed.
+2026-03-04 14:51:21 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-04 14:51:21 [TestNG-test-OrangeHRMTest_chrome-2] TRACE BaseClass - This is a Trace message
+2026-03-04 14:51:21 [TestNG-test-OrangeHRMTest_chrome-2] DEBUG BaseClass - This is a debug message
+2026-03-04 14:51:21 [TestNG-test-OrangeHRMTest_chrome-2] WARN  BaseClass - This is a warm message
+2026-03-04 14:53:34 [main] INFO  BaseClass - properties file loaded
+2026-03-04 14:55:49 [main] INFO  BaseClass - properties file loaded
+2026-03-05 12:09:48 [main] INFO  BaseClass - properties file loaded
+2026-03-05 12:09:51 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - Chrome Instance is created.
+2026-03-05 12:09:51 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - Chrome Instance is created.
+2026-03-05 12:10:00 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-05 12:10:00 [TestNG-test-OrangeHRMTest_chrome-1] TRACE BaseClass - This is a Trace message
+2026-03-05 12:10:00 [TestNG-test-OrangeHRMTest_chrome-1] DEBUG BaseClass - This is a debug message
+2026-03-05 12:10:00 [TestNG-test-OrangeHRMTest_chrome-1] WARN  BaseClass - This is a warm message
+2026-03-05 12:10:00 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - ActionDriver initlialized for thread: 34
+2026-03-05 12:10:00 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - WebDriver instance is closed.
+2026-03-05 12:10:01 [TestNG-test-OrangeHRMTest_chrome-2] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-05 12:10:01 [TestNG-test-OrangeHRMTest_chrome-2] TRACE BaseClass - This is a Trace message
+2026-03-05 12:10:01 [TestNG-test-OrangeHRMTest_chrome-2] DEBUG BaseClass - This is a debug message
+2026-03-05 12:10:01 [TestNG-test-OrangeHRMTest_chrome-2] WARN  BaseClass - This is a warm message
+2026-03-05 12:19:10 [main] INFO  BaseClass - properties file loaded
+2026-03-05 12:19:11 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - Chrome Instance is created.
+2026-03-05 12:19:23 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-05 12:19:23 [TestNG-test-OrangeHRMTest_chrome-1] TRACE BaseClass - This is a Trace message
+2026-03-05 12:19:23 [TestNG-test-OrangeHRMTest_chrome-1] DEBUG BaseClass - This is a debug message
+2026-03-05 12:19:23 [TestNG-test-OrangeHRMTest_chrome-1] WARN  BaseClass - This is a warm message
+2026-03-05 12:19:24 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - ActionDriver initlialized for thread: 34
+2026-03-05 12:20:09 [TestNG-test-OrangeHRMTest_chrome-1] INFO  ActionDriver - Unable to click the element:invalid session id
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [c8e90c026d9d3bd63526aa413e2ad2b7, findElement {using=xpath, value=//button[@type='submit']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57653}, goog:processID: 12680, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57653/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c8e90c026d9d3bd63526aa413e2ad2b7
+2026-03-05 12:20:09 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - WebDriver instance is closed.
+2026-03-05 12:20:51 [main] INFO  BaseClass - properties file loaded
+2026-03-05 12:20:52 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - Chrome Instance is created.
+2026-03-05 12:21:01 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-05 12:21:01 [TestNG-test-OrangeHRMTest_chrome-1] TRACE BaseClass - This is a Trace message
+2026-03-05 12:21:01 [TestNG-test-OrangeHRMTest_chrome-1] DEBUG BaseClass - This is a debug message
+2026-03-05 12:21:01 [TestNG-test-OrangeHRMTest_chrome-1] WARN  BaseClass - This is a warm message
+2026-03-05 12:21:01 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - ActionDriver initlialized for thread: 34
+2026-03-05 12:21:01 [TestNG-test-OrangeHRMTest_chrome-1] INFO  ActionDriver - Entered text on Element with name: username-->Admi
+2026-03-05 12:21:02 [TestNG-test-OrangeHRMTest_chrome-1] INFO  ActionDriver - Entered text on Element with name: password-->admin12
+2026-03-05 12:21:02 [TestNG-test-OrangeHRMTest_chrome-1] INFO  ActionDriver - clicked an element-->Element with text: 登录
+2026-03-05 12:22:02 [TestNG-test-OrangeHRMTest_chrome-1] INFO  BaseClass - WebDriver instance is closed.
+2026-03-05 12:22:53 [main] INFO  BaseClass - properties file loaded
+2026-03-05 12:22:55 [main] INFO  BaseClass - Chrome Instance is created.
+2026-03-05 12:23:03 [main] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-05 12:23:03 [main] TRACE BaseClass - This is a Trace message
+2026-03-05 12:23:03 [main] DEBUG BaseClass - This is a debug message
+2026-03-05 12:23:03 [main] WARN  BaseClass - This is a warm message
+2026-03-05 12:23:03 [main] INFO  BaseClass - ActionDriver initlialized for thread: 1
+2026-03-05 12:23:03 [main] INFO  ActionDriver - Entered text on Element with name: username-->Admi
+2026-03-05 12:23:03 [main] INFO  ActionDriver - Entered text on Element with name: password-->admin12
+2026-03-05 12:23:03 [main] INFO  ActionDriver - clicked an element-->Element with text: 登录
+2026-03-05 12:23:48 [main] INFO  BaseClass - WebDriver instance is closed.
+2026-03-06 13:42:24 [main] INFO  BaseClass - properties file loaded
+2026-03-06 13:42:28 [main] INFO  BaseClass - Chrome Instance is created.
+2026-03-06 13:42:36 [main] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-06 13:42:36 [main] TRACE BaseClass - This is a Trace message
+2026-03-06 13:42:36 [main] DEBUG BaseClass - This is a debug message
+2026-03-06 13:42:36 [main] WARN  BaseClass - This is a warm message
+2026-03-06 13:42:36 [main] INFO  BaseClass - ActionDriver initlialized for thread: 1
+2026-03-06 13:42:37 [main] INFO  ActionDriver - Entered text on Element with name: username-->Admi
+2026-03-06 13:42:37 [main] INFO  ActionDriver - Entered text on Element with name: password-->admin12
+2026-03-06 13:42:37 [main] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-03-06 13:43:37 [main] INFO  BaseClass - WebDriver instance is closed.
+2026-03-06 14:31:26 [main] INFO  BaseClass - properties file loaded
+2026-03-06 14:31:27 [main] INFO  BaseClass - Chrome Instance is created.
+2026-03-06 14:31:34 [main] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-06 14:31:34 [main] TRACE BaseClass - This is a Trace message
+2026-03-06 14:31:34 [main] DEBUG BaseClass - This is a debug message
+2026-03-06 14:31:34 [main] WARN  BaseClass - This is a warm message
+2026-03-06 14:31:34 [main] INFO  BaseClass - ActionDriver initlialized for thread: 1
+2026-03-06 14:31:34 [main] INFO  BaseClass - WebDriver instance is closed.
+2026-03-06 14:33:31 [main] INFO  BaseClass - properties file loaded
+2026-03-06 14:33:32 [main] INFO  BaseClass - Chrome Instance is created.
+2026-03-06 14:33:39 [main] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-06 14:33:39 [main] TRACE BaseClass - This is a Trace message
+2026-03-06 14:33:39 [main] DEBUG BaseClass - This is a debug message
+2026-03-06 14:33:39 [main] WARN  BaseClass - This is a warm message
+2026-03-06 14:33:39 [main] INFO  BaseClass - ActionDriver initlialized for thread: 1
+2026-03-06 14:33:40 [main] INFO  BaseClass - WebDriver instance is closed.
+2026-03-06 14:59:41 [main] INFO  BaseClass - properties file loaded
+2026-03-06 14:59:43 [main] INFO  BaseClass - Chrome Instance is created.
+2026-03-06 14:59:54 [main] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-06 14:59:54 [main] TRACE BaseClass - This is a Trace message
+2026-03-06 14:59:54 [main] DEBUG BaseClass - This is a debug message
+2026-03-06 14:59:54 [main] WARN  BaseClass - This is a warm message
+2026-03-06 14:59:54 [main] INFO  BaseClass - ActionDriver initlialized for thread: 1
+2026-03-06 14:59:54 [main] INFO  BaseClass - WebDriver instance is closed.
+2026-03-06 15:01:42 [main] INFO  BaseClass - properties file loaded
+2026-03-06 15:01:43 [main] INFO  BaseClass - Chrome Instance is created.
+2026-03-06 15:01:52 [main] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-06 15:01:52 [main] TRACE BaseClass - This is a Trace message
+2026-03-06 15:01:52 [main] DEBUG BaseClass - This is a debug message
+2026-03-06 15:01:52 [main] WARN  BaseClass - This is a warm message
+2026-03-06 15:01:52 [main] INFO  BaseClass - ActionDriver initlialized for thread: 1
+2026-03-06 15:01:52 [main] INFO  BaseClass - WebDriver instance is closed.
+2026-03-07 13:41:29 [main] INFO  BaseClass - properties file loaded
+2026-03-07 13:41:33 [main] INFO  BaseClass - Chrome Instance is created.
+2026-03-07 13:41:40 [main] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-07 13:41:40 [main] TRACE BaseClass - This is a Trace message
+2026-03-07 13:41:40 [main] DEBUG BaseClass - This is a debug message
+2026-03-07 13:41:40 [main] WARN  BaseClass - This is a warm message
+2026-03-07 13:41:40 [main] INFO  BaseClass - ActionDriver initlialized for thread: 1
+2026-03-07 13:41:40 [main] INFO  BaseClass - WebDriver instance is closed.
+2026-03-07 13:42:25 [main] INFO  BaseClass - properties file loaded
+2026-03-07 13:42:27 [main] INFO  BaseClass - Chrome Instance is created.
+2026-03-07 13:42:35 [main] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-07 13:42:35 [main] TRACE BaseClass - This is a Trace message
+2026-03-07 13:42:35 [main] DEBUG BaseClass - This is a debug message
+2026-03-07 13:42:35 [main] WARN  BaseClass - This is a warm message
+2026-03-07 13:42:35 [main] INFO  BaseClass - ActionDriver initlialized for thread: 1
+2026-03-07 13:42:35 [main] INFO  ActionDriver - Applied the border with color green to element: Element with name: username
+2026-03-07 13:42:36 [main] INFO  ActionDriver - Entered text on Element with name: username-->orangehrm_hverma
+2026-03-07 13:42:36 [main] INFO  ActionDriver - Applied the border with color green to element: Element with name: password
+2026-03-07 13:42:36 [main] INFO  ActionDriver - Entered text on Element with name: password-->Passw0rd@7654321
+2026-03-07 13:42:36 [main] INFO  ActionDriver - Applied the border with color green to element: Element with text: Login
+2026-03-07 13:42:36 [main] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-03-18 13:20:50 [main] INFO  BaseClass - config.properties file loaded
+2026-03-18 13:21:43 [main] INFO  BaseClass - config.properties file loaded
+2026-03-18 13:21:59 [main] INFO  BaseClass - config.properties file loaded
+2026-03-18 13:38:36 [main] INFO  BaseClass - config.properties file loaded
+2026-03-18 13:45:10 [main] INFO  BaseClass - config.properties file loaded
+2026-03-18 13:45:12 [main] INFO  BaseClass - FirefoxDriver Instance is created.
+2026-03-18 13:46:02 [main] INFO  BaseClass - config.properties file loaded
+2026-03-18 13:46:04 [main] INFO  BaseClass - FirefoxDriver Instance is created.
+2026-03-18 13:52:56 [main] INFO  BaseClass - config.properties file loaded
+2026-03-18 13:53:00 [main] INFO  BaseClass - ChromeDriver Instance is created.
+2026-03-18 13:54:47 [main] INFO  BaseClass - config.properties file loaded
+2026-03-18 13:57:40 [main] INFO  BaseClass - config.properties file loaded
+2026-03-18 14:04:48 [main] INFO  BaseClass - config.properties file loaded
+2026-03-18 14:04:49 [main] INFO  BaseClass - ChromeDriver Instance is created.
+2026-03-18 14:06:16 [main] INFO  BaseClass - config.properties file loaded
+2026-03-18 14:06:17 [main] INFO  BaseClass - ChromeDriver Instance is created.
+2026-03-18 14:43:26 [main] INFO  BaseClass - config.properties file loaded
+2026-03-18 14:43:28 [main] INFO  BaseClass - ChromeDriver Instance is created.
+2026-03-18 14:44:54 [main] INFO  BaseClass - config.properties file loaded
+2026-03-18 14:44:55 [main] INFO  BaseClass - ChromeDriver Instance is created.
+2026-03-18 14:46:54 [main] INFO  BaseClass - config.properties file loaded
+2026-03-18 14:46:56 [main] INFO  BaseClass - ChromeDriver Instance is created.
+2026-03-18 14:47:37 [main] INFO  BaseClass - config.properties file loaded
+2026-03-18 14:47:39 [main] INFO  BaseClass - ChromeDriver Instance is created.
+2026-03-18 14:49:06 [main] INFO  BaseClass - config.properties file loaded
+2026-03-18 14:49:07 [main] INFO  BaseClass - ChromeDriver Instance is created.
+2026-03-18 14:49:26 [main] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-18 14:49:26 [main] TRACE BaseClass - This is a Trace message
+2026-03-18 14:49:26 [main] DEBUG BaseClass - This is a debug message
+2026-03-18 14:49:26 [main] WARN  BaseClass - This is a warm message
+2026-03-18 14:49:26 [main] INFO  ActionDriver - WebDriver instance is created.
+2026-03-18 14:49:26 [main] INFO  BaseClass - ActionDriver initlialized for thread: 1
+2026-03-18 14:49:35 [main] INFO  ActionDriver - Applied the border with color green to element: Element with name: username
+2026-03-18 14:49:36 [main] INFO  ActionDriver - Entered text on Element with name: username-->Admin
+2026-03-18 14:49:36 [main] INFO  ActionDriver - Applied the border with color green to element: Element with name: password
+2026-03-18 14:49:36 [main] INFO  ActionDriver - Entered text on Element with name: password-->admin123
+2026-03-18 14:49:36 [main] INFO  ActionDriver - Applied the border with color green to element: Element with text: Login
+2026-03-18 14:49:36 [main] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-03-18 14:50:20 [main] INFO  ActionDriver - Applied the border with color green to element: Element with text: Admin
+2026-03-18 14:50:20 [main] INFO  ActionDriver - Element is displayed Element with text: Admin
+2026-03-18 14:50:23 [main] INFO  BaseClass - WebDriver instance is closed.
+2026-03-18 14:50:24 [main] INFO  BaseClass - ChromeDriver Instance is created.
+2026-03-18 14:50:49 [main] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-18 14:50:49 [main] TRACE BaseClass - This is a Trace message
+2026-03-18 14:50:49 [main] DEBUG BaseClass - This is a debug message
+2026-03-18 14:50:49 [main] WARN  BaseClass - This is a warm message
+2026-03-18 14:50:49 [main] INFO  ActionDriver - WebDriver instance is created.
+2026-03-18 14:50:49 [main] INFO  BaseClass - ActionDriver initlialized for thread: 1
+2026-03-18 14:51:01 [main] INFO  ActionDriver - Applied the border with color green to element: Element with name: username
+2026-03-18 14:51:02 [main] INFO  ActionDriver - Entered text on Element with name: username-->Admi
+2026-03-18 14:51:02 [main] INFO  ActionDriver - Applied the border with color green to element: Element with name: password
+2026-03-18 14:51:02 [main] INFO  ActionDriver - Entered text on Element with name: password-->admin12
+2026-03-18 14:51:02 [main] INFO  ActionDriver - Applied the border with color green to element: Element with text: Login
+2026-03-18 14:51:23 [main] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-03-18 14:51:35 [main] INFO  ActionDriver - Applied the border with color red to element: Element located using: By.xpath: //p[text()='Invalid credentials']/preceding-sibling::i
+2026-03-18 14:51:35 [main] INFO  BaseClass - WebDriver instance is closed.
+2026-03-18 14:51:36 [main] INFO  BaseClass - ChromeDriver Instance is created.
+2026-03-18 14:51:54 [main] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-18 14:51:54 [main] TRACE BaseClass - This is a Trace message
+2026-03-18 14:51:54 [main] DEBUG BaseClass - This is a debug message
+2026-03-18 14:51:54 [main] WARN  BaseClass - This is a warm message
+2026-03-18 14:51:54 [main] INFO  ActionDriver - WebDriver instance is created.
+2026-03-18 14:51:54 [main] INFO  BaseClass - ActionDriver initlialized for thread: 1
+2026-03-18 14:52:03 [main] INFO  ActionDriver - Applied the border with color green to element: Element with name: username
+2026-03-18 14:52:03 [main] INFO  ActionDriver - Entered text on Element with name: username-->Admi
+2026-03-18 14:52:03 [main] INFO  ActionDriver - Applied the border with color green to element: Element with name: password
+2026-03-18 14:52:03 [main] INFO  ActionDriver - Entered text on Element with name: password-->admin12
+2026-03-18 14:52:03 [main] INFO  ActionDriver - Applied the border with color green to element: Element with text: Login
+2026-03-18 14:52:03 [main] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-03-18 14:52:33 [main] INFO  ActionDriver - Applied the border with color red to element: Element located using: By.xpath: //p[text()='Invalid credentials']/preceding-sibling::i
+2026-03-18 14:52:33 [main] INFO  BaseClass - WebDriver instance is closed.
+2026-03-18 14:52:34 [main] INFO  BaseClass - ChromeDriver Instance is created.
+2026-03-18 14:53:03 [main] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-03-18 14:53:03 [main] TRACE BaseClass - This is a Trace message
+2026-03-18 14:53:03 [main] DEBUG BaseClass - This is a debug message
+2026-03-18 14:53:03 [main] WARN  BaseClass - This is a warm message
+2026-03-18 14:53:03 [main] INFO  ActionDriver - WebDriver instance is created.
+2026-03-18 14:53:03 [main] INFO  BaseClass - ActionDriver initlialized for thread: 1
+2026-03-18 14:53:13 [main] INFO  ActionDriver - Applied the border with color green to element: Element with name: username
+2026-03-18 14:53:13 [main] INFO  ActionDriver - Entered text on Element with name: username-->Admi
+2026-03-18 14:53:13 [main] INFO  ActionDriver - Applied the border with color green to element: Element with name: password
+2026-03-18 14:53:14 [main] INFO  ActionDriver - Entered text on Element with name: password-->admin12
+2026-03-18 14:53:14 [main] INFO  ActionDriver - Applied the border with color green to element: Element with text: Login
+2026-03-18 14:53:14 [main] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-03-18 14:53:56 [main] INFO  ActionDriver - Applied the border with color red to element: Element located using: By.xpath: //p[text()='Invalid credentials']/preceding-sibling::i
+2026-03-18 14:53:57 [main] INFO  BaseClass - WebDriver instance is closed.

@@ -1,0 +1,268 @@
+2026-03-02 15:43:05 [main] ERROR BaseClass - This is a error message
+2026-03-02 15:43:05 [main] FATAL BaseClass - This is a fatal message
+2026-03-02 15:43:22 [main] ERROR ActionDriver - Element not visible:invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=145.0.7632.117)
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [95e5b69a184b047006029658728b9983, findElements {value=//input[@name='username'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63522}, goog:processID: 23160, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63522/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 95e5b69a184b047006029658728b9983
+2026-03-02 15:43:22 [main] ERROR ActionDriver - Unable to enter the value:invalid session id
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [95e5b69a184b047006029658728b9983, findElement {value=//input[@name='username'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63522}, goog:processID: 23160, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63522/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 95e5b69a184b047006029658728b9983
+2026-03-02 15:43:22 [main] ERROR ActionDriver - Element not visible:invalid session id
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [95e5b69a184b047006029658728b9983, findElements {value=//input[@name='password'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63522}, goog:processID: 23160, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63522/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 95e5b69a184b047006029658728b9983
+2026-03-02 15:43:22 [main] ERROR ActionDriver - Unable to enter the value:invalid session id
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [95e5b69a184b047006029658728b9983, findElement {value=//input[@name='password'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63522}, goog:processID: 23160, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63522/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 95e5b69a184b047006029658728b9983
+2026-03-02 15:43:22 [main] ERROR ActionDriver - Element not clickble:invalid session id
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [95e5b69a184b047006029658728b9983, findElement {value=//button[@type='submit'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63522}, goog:processID: 23160, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63522/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 95e5b69a184b047006029658728b9983
+2026-03-02 15:43:22 [main] ERROR ActionDriver - Element not clickble:invalid session id
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [95e5b69a184b047006029658728b9983, findElement {value=oxd-userdropdown-name, using=class name}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63522}, goog:processID: 23160, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63522/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 95e5b69a184b047006029658728b9983
+2026-03-02 15:43:22 [main] ERROR ActionDriver - Element not clickble:invalid session id
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [95e5b69a184b047006029658728b9983, findElement {value=//a[text()='Logout'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63522}, goog:processID: 23160, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63522/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 95e5b69a184b047006029658728b9983
+2026-03-03 14:34:22 [main] ERROR BaseClass - This is a error message
+2026-03-03 14:34:22 [main] FATAL BaseClass - This is a fatal message
+2026-03-03 14:34:53 [main] ERROR ActionDriver - Element is not visible: no such element: Unable to locate element: {"method":"css selector","selector":".oxd\-userdropdown\-name"}
+  (Session info: chrome=145.0.7632.117)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0eef6a1ac84af584d04115d033e758e0, findElement {using=class name, value=oxd-userdropdown-name}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61904}, goog:processID: 8792, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61904/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0eef6a1ac84af584d04115d033e758e0
+2026-03-03 14:35:23 [main] ERROR ActionDriver - Element not clickble:Expected condition failed: waiting for element to be clickable: By.className: oxd-userdropdown-name (tried for 30 second(s) with 500 milliseconds interval)
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61904}, goog:processID: 8792, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61904/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0eef6a1ac84af584d04115d033e758e0
+2026-03-03 14:36:23 [main] ERROR ActionDriver - Element is not visible: no such element: Unable to locate element: {"method":"xpath","selector":"//a[text()='Logout']"}
+  (Session info: chrome=145.0.7632.117)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0eef6a1ac84af584d04115d033e758e0, findElement {using=xpath, value=//a[text()='Logout']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61904}, goog:processID: 8792, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61904/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0eef6a1ac84af584d04115d033e758e0
+2026-03-03 14:36:53 [main] ERROR ActionDriver - Element not clickble:Expected condition failed: waiting for element to be clickable: By.xpath: //a[text()='Logout'] (tried for 30 second(s) with 500 milliseconds interval)
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61904}, goog:processID: 8792, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61904/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0eef6a1ac84af584d04115d033e758e0
+2026-03-03 15:11:04 [TestNG-test-OrangeHRMTest_chrome-1] ERROR BaseClass - This is a error message
+2026-03-03 15:11:04 [TestNG-test-OrangeHRMTest_chrome-1] FATAL BaseClass - This is a fatal message
+2026-03-03 15:11:06 [TestNG-test-OrangeHRMTest_chrome-2] ERROR BaseClass - This is a error message
+2026-03-03 15:11:06 [TestNG-test-OrangeHRMTest_chrome-2] FATAL BaseClass - This is a fatal message
+2026-03-03 15:11:07 [TestNG-test-OrangeHRMTest_chrome-4] ERROR BaseClass - This is a error message
+2026-03-03 15:11:07 [TestNG-test-OrangeHRMTest_chrome-4] FATAL BaseClass - This is a fatal message
+2026-03-03 15:11:08 [TestNG-test-OrangeHRMTest_chrome-3] ERROR BaseClass - This is a error message
+2026-03-03 15:11:08 [TestNG-test-OrangeHRMTest_chrome-3] FATAL BaseClass - This is a fatal message
+2026-03-03 15:51:11 [TestNG-test-OrangeHRMTest_chrome-1] ERROR BaseClass - This is a error message
+2026-03-03 15:51:11 [TestNG-test-OrangeHRMTest_chrome-1] FATAL BaseClass - This is a fatal message
+2026-03-03 15:51:49 [TestNG-test-OrangeHRMTest_chrome-3] ERROR BaseClass - This is a error message
+2026-03-03 15:51:49 [TestNG-test-OrangeHRMTest_chrome-3] FATAL BaseClass - This is a fatal message
+2026-03-03 15:51:50 [TestNG-test-OrangeHRMTest_chrome-2] ERROR BaseClass - This is a error message
+2026-03-03 15:51:50 [TestNG-test-OrangeHRMTest_chrome-2] FATAL BaseClass - This is a fatal message
+2026-03-03 15:51:50 [TestNG-test-OrangeHRMTest_chrome-4] ERROR BaseClass - This is a error message
+2026-03-03 15:51:50 [TestNG-test-OrangeHRMTest_chrome-4] FATAL BaseClass - This is a fatal message
+2026-03-03 15:54:14 [TestNG-test-OrangeHRMTest_chrome-1] ERROR BaseClass - This is a error message
+2026-03-03 15:54:14 [TestNG-test-OrangeHRMTest_chrome-1] FATAL BaseClass - This is a fatal message
+2026-03-03 15:54:14 [TestNG-test-OrangeHRMTest_chrome-2] ERROR BaseClass - This is a error message
+2026-03-03 15:54:14 [TestNG-test-OrangeHRMTest_chrome-2] FATAL BaseClass - This is a fatal message
+2026-03-04 14:28:07 [TestNG-test-OrangeHRMTest_chrome-1] ERROR BaseClass - This is a error message
+2026-03-04 14:28:07 [TestNG-test-OrangeHRMTest_chrome-1] FATAL BaseClass - This is a fatal message
+2026-03-04 14:28:08 [TestNG-test-OrangeHRMTest_chrome-2] ERROR BaseClass - This is a error message
+2026-03-04 14:28:08 [TestNG-test-OrangeHRMTest_chrome-2] FATAL BaseClass - This is a fatal message
+2026-03-04 14:29:13 [TestNG-test-OrangeHRMTest_chrome-2] ERROR BaseClass - This is a error message
+2026-03-04 14:29:13 [TestNG-test-OrangeHRMTest_chrome-2] FATAL BaseClass - This is a fatal message
+2026-03-04 14:29:13 [TestNG-test-OrangeHRMTest_chrome-1] ERROR BaseClass - This is a error message
+2026-03-04 14:29:13 [TestNG-test-OrangeHRMTest_chrome-1] FATAL BaseClass - This is a fatal message
+2026-03-04 14:35:51 [TestNG-test-OrangeHRMTest_chrome-2] ERROR BaseClass - This is a error message
+2026-03-04 14:35:51 [TestNG-test-OrangeHRMTest_chrome-2] FATAL BaseClass - This is a fatal message
+2026-03-04 14:36:12 [TestNG-test-OrangeHRMTest_chrome-1] ERROR BaseClass - This is a error message
+2026-03-04 14:36:12 [TestNG-test-OrangeHRMTest_chrome-1] FATAL BaseClass - This is a fatal message
+2026-03-04 14:36:51 [TestNG-test-OrangeHRMTest_chrome-1] ERROR BaseClass - This is a error message
+2026-03-04 14:36:51 [TestNG-test-OrangeHRMTest_chrome-1] FATAL BaseClass - This is a fatal message
+2026-03-04 14:37:12 [TestNG-test-OrangeHRMTest_chrome-2] ERROR BaseClass - This is a error message
+2026-03-04 14:37:12 [TestNG-test-OrangeHRMTest_chrome-2] FATAL BaseClass - This is a fatal message
+2026-03-04 14:38:20 [TestNG-test-OrangeHRMTest_chrome-2] ERROR BaseClass - This is a error message
+2026-03-04 14:38:20 [TestNG-test-OrangeHRMTest_chrome-2] FATAL BaseClass - This is a fatal message
+2026-03-04 14:38:23 [TestNG-test-OrangeHRMTest_chrome-1] ERROR BaseClass - This is a error message
+2026-03-04 14:38:23 [TestNG-test-OrangeHRMTest_chrome-1] FATAL BaseClass - This is a fatal message
+2026-03-04 14:39:10 [TestNG-test-OrangeHRMTest_chrome-2] ERROR BaseClass - This is a error message
+2026-03-04 14:39:10 [TestNG-test-OrangeHRMTest_chrome-2] FATAL BaseClass - This is a fatal message
+2026-03-04 14:39:19 [TestNG-test-OrangeHRMTest_chrome-1] ERROR BaseClass - This is a error message
+2026-03-04 14:39:19 [TestNG-test-OrangeHRMTest_chrome-1] FATAL BaseClass - This is a fatal message
+2026-03-04 14:51:20 [TestNG-test-OrangeHRMTest_chrome-1] ERROR BaseClass - This is a error message
+2026-03-04 14:51:20 [TestNG-test-OrangeHRMTest_chrome-1] FATAL BaseClass - This is a fatal message
+2026-03-04 14:51:21 [TestNG-test-OrangeHRMTest_chrome-2] ERROR BaseClass - This is a error message
+2026-03-04 14:51:21 [TestNG-test-OrangeHRMTest_chrome-2] FATAL BaseClass - This is a fatal message
+2026-03-05 12:10:00 [TestNG-test-OrangeHRMTest_chrome-1] ERROR BaseClass - This is a error message
+2026-03-05 12:10:00 [TestNG-test-OrangeHRMTest_chrome-1] FATAL BaseClass - This is a fatal message
+2026-03-05 12:10:01 [TestNG-test-OrangeHRMTest_chrome-2] ERROR BaseClass - This is a error message
+2026-03-05 12:10:01 [TestNG-test-OrangeHRMTest_chrome-2] FATAL BaseClass - This is a fatal message
+2026-03-05 12:19:23 [TestNG-test-OrangeHRMTest_chrome-1] ERROR BaseClass - This is a error message
+2026-03-05 12:19:23 [TestNG-test-OrangeHRMTest_chrome-1] FATAL BaseClass - This is a fatal message
+2026-03-05 12:19:54 [TestNG-test-OrangeHRMTest_chrome-1] ERROR ActionDriver - Element not visible:Expected condition failed: waiting for visibility of all elements located by By.xpath: //input[@name='username'] (tried for 30 second(s) with 500 milliseconds interval)
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57653}, goog:processID: 12680, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57653/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c8e90c026d9d3bd63526aa413e2ad2b7
+2026-03-05 12:20:09 [TestNG-test-OrangeHRMTest_chrome-1] ERROR ActionDriver - Unable to enter the value:invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=145.0.7632.117)
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [c8e90c026d9d3bd63526aa413e2ad2b7, findElement {using=xpath, value=//input[@name='username']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57653}, goog:processID: 12680, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57653/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c8e90c026d9d3bd63526aa413e2ad2b7
+2026-03-05 12:20:09 [TestNG-test-OrangeHRMTest_chrome-1] ERROR ActionDriver - Element not visible:invalid session id
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [c8e90c026d9d3bd63526aa413e2ad2b7, findElements {using=xpath, value=//input[@name='password']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57653}, goog:processID: 12680, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57653/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c8e90c026d9d3bd63526aa413e2ad2b7
+2026-03-05 12:20:09 [TestNG-test-OrangeHRMTest_chrome-1] ERROR ActionDriver - Unable to enter the value:invalid session id
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [c8e90c026d9d3bd63526aa413e2ad2b7, findElement {using=xpath, value=//input[@name='password']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57653}, goog:processID: 12680, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57653/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c8e90c026d9d3bd63526aa413e2ad2b7
+2026-03-05 12:20:09 [TestNG-test-OrangeHRMTest_chrome-1] ERROR ActionDriver - Element is not visible: invalid session id
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [c8e90c026d9d3bd63526aa413e2ad2b7, findElement {using=xpath, value=//button[@type='submit']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57653}, goog:processID: 12680, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57653/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c8e90c026d9d3bd63526aa413e2ad2b7
+2026-03-05 12:20:09 [TestNG-test-OrangeHRMTest_chrome-1] ERROR ActionDriver - Element not clickble:invalid session id
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [c8e90c026d9d3bd63526aa413e2ad2b7, findElement {using=xpath, value=//button[@type='submit']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57653}, goog:processID: 12680, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57653/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c8e90c026d9d3bd63526aa413e2ad2b7
+2026-03-05 12:20:09 [TestNG-test-OrangeHRMTest_chrome-1] ERROR ActionDriver - Element not visible:invalid session id
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [c8e90c026d9d3bd63526aa413e2ad2b7, findElements {using=xpath, value=//p[text()='Invalid credentials']/preceding-sibling::i}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57653}, goog:processID: 12680, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57653/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c8e90c026d9d3bd63526aa413e2ad2b7
+2026-03-05 12:20:09 [TestNG-test-OrangeHRMTest_chrome-1] ERROR ActionDriver - Unable to compare Texts:invalid session id
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [c8e90c026d9d3bd63526aa413e2ad2b7, findElement {using=xpath, value=//p[text()='Invalid credentials']/preceding-sibling::i}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57653}, goog:processID: 12680, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57653/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c8e90c026d9d3bd63526aa413e2ad2b7
+2026-03-05 12:21:01 [TestNG-test-OrangeHRMTest_chrome-1] ERROR BaseClass - This is a error message
+2026-03-05 12:21:01 [TestNG-test-OrangeHRMTest_chrome-1] FATAL BaseClass - This is a fatal message
+2026-03-05 12:21:32 [TestNG-test-OrangeHRMTest_chrome-1] ERROR ActionDriver - Element not visible:Expected condition failed: waiting for visibility of all elements located by By.xpath: //p[text()='Invalid credentials']/preceding-sibling::i (tried for 30 second(s) with 500 milliseconds interval)
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50901}, goog:processID: 19396, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50901/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 840278f5ef8b9d2c6e367c5195df8f01
+2026-03-05 12:22:02 [TestNG-test-OrangeHRMTest_chrome-1] ERROR ActionDriver - Unable to compare Texts:no such element: Unable to locate element: {"method":"xpath","selector":"//p[text()='Invalid credentials']/preceding-sibling::i"}
+  (Session info: chrome=145.0.7632.117)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [840278f5ef8b9d2c6e367c5195df8f01, findElement {using=xpath, value=//p[text()='Invalid credentials']/preceding-sibling::i}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50901}, goog:processID: 19396, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50901/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 840278f5ef8b9d2c6e367c5195df8f01
+2026-03-05 12:23:03 [main] ERROR BaseClass - This is a error message
+2026-03-05 12:23:03 [main] FATAL BaseClass - This is a fatal message
+2026-03-05 12:23:33 [main] ERROR ActionDriver - Element not visible:Expected condition failed: waiting for visibility of all elements located by By.xpath: //p[text()='Invalid credentials']/preceding-sibling::i (tried for 30 second(s) with 500 milliseconds interval)
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53915}, goog:processID: 24172, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53915/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6e544d5d6673af7f649248e95dc405b4
+2026-03-05 12:23:48 [main] ERROR ActionDriver - Texts are not Matching: not equals Invalid credentials
+2026-03-06 13:42:36 [main] ERROR BaseClass - This is a error message
+2026-03-06 13:42:36 [main] FATAL BaseClass - This is a fatal message
+2026-03-06 13:43:07 [main] ERROR ActionDriver - Element not visible:Expected condition failed: waiting for visibility of all elements located by By.xpath: //p[text()='Invalid credentials']/preceding-sibling::i (tried for 30 second(s) with 500 milliseconds interval)
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64413}, goog:processID: 30284, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64413/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 2ab4301896b779d04e73ed47373d1c2d
+2026-03-06 13:43:37 [main] ERROR ActionDriver - Unable to compare Texts:no such element: Unable to locate element: {"method":"xpath","selector":"//p[text()='Invalid credentials']/preceding-sibling::i"}
+  (Session info: chrome=145.0.7632.117)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [2ab4301896b779d04e73ed47373d1c2d, findElement {value=//p[text()='Invalid credentials']/preceding-sibling::i, using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64413}, goog:processID: 30284, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64413/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 2ab4301896b779d04e73ed47373d1c2d
+2026-03-06 14:31:34 [main] ERROR BaseClass - This is a error message
+2026-03-06 14:31:34 [main] FATAL BaseClass - This is a fatal message
+2026-03-06 14:33:39 [main] ERROR BaseClass - This is a error message
+2026-03-06 14:33:39 [main] FATAL BaseClass - This is a fatal message
+2026-03-06 14:59:54 [main] ERROR BaseClass - This is a error message
+2026-03-06 14:59:54 [main] FATAL BaseClass - This is a fatal message
+2026-03-06 15:01:52 [main] ERROR BaseClass - This is a error message
+2026-03-06 15:01:52 [main] FATAL BaseClass - This is a fatal message
+2026-03-07 13:41:40 [main] ERROR BaseClass - This is a error message
+2026-03-07 13:41:40 [main] FATAL BaseClass - This is a fatal message
+2026-03-07 13:42:35 [main] ERROR BaseClass - This is a error message
+2026-03-07 13:42:35 [main] FATAL BaseClass - This is a fatal message
+2026-03-07 13:43:06 [main] ERROR ActionDriver - Element not visible:Expected condition failed: waiting for visibility of all elements located by By.xpath: //span[text()='Admin'] (tried for 30 second(s) with 500 milliseconds interval)
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54807}, goog:processID: 27432, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54807/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7c38a2c024d03c60fb3cb5da9a719fc3
+2026-03-18 14:49:26 [main] ERROR BaseClass - This is a error message
+2026-03-18 14:49:26 [main] FATAL BaseClass - This is a fatal message
+2026-03-18 14:50:49 [main] ERROR BaseClass - This is a error message
+2026-03-18 14:50:49 [main] FATAL BaseClass - This is a fatal message
+2026-03-18 14:51:35 [main] ERROR ActionDriver - Texts are not Matching: not equals Invalid credentials
+2026-03-18 14:51:54 [main] ERROR BaseClass - This is a error message
+2026-03-18 14:51:54 [main] FATAL BaseClass - This is a fatal message
+2026-03-18 14:52:33 [main] ERROR ActionDriver - Texts are not Matching: not equals Invalid credentials
+2026-03-18 14:53:03 [main] ERROR BaseClass - This is a error message
+2026-03-18 14:53:03 [main] FATAL BaseClass - This is a fatal message
+2026-03-18 14:53:56 [main] ERROR ActionDriver - Texts are not Matching: not equals Invalid credentials

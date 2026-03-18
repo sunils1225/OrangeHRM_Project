@@ -1,0 +1,19 @@
+package com.orangehrm.test;
+
+import org.testng.annotations.Test;
+
+import com.orangehrm.base.BaseClass;
+import com.orangehrm.utilities.ExtentManager;
+
+public class DummyClass2 extends BaseClass {
+
+	@Test
+	public void DummyTest() {
+		String title = getDriver().getTitle();
+		//ExtentManager.logStep("verifying the title");--This has been implemented in TestListener
+		assert title.equals("OrangeHRM") : "Test Failed - Title is Not Matching";
+
+		System.out.println("Test Passed - Title is Matching");
+		ExtentManager.logStep("Validation Successful");
+	}
+}
